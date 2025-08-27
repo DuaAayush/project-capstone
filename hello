@@ -1,0 +1,24 @@
+Unit tests for the API ✅
+Checks that the API endpoints behave as expected, return the correct output, and handle invalid input gracefully.
+Unit tests for the model ✅
+Verifies that the model produces outputs within expected ranges and that its methods (like predict) work correctly.
+Unit tests for logging ✅
+Ensures that events such as predictions, errors, and requests are being logged accurately for monitoring purposes.
+Single script to run all unit tests & all pass ✅
+Confirms automation and consistency in testing, making it easy to validate the full system.
+Mechanism to monitor performance ✅
+Includes monitoring accuracy, drift, or latency over time for deployed models.
+Isolation of read/write tests from production ✅
+Prevents test operations from interfering with actual production data or logs.
+API works as expected ✅
+Confirms the API can handle requests such as predictions for individual countries or all countries combined.
+Data ingestion exists as function or script ✅
+Enables automation and reproducibility in preparing and feeding data to the model.
+Multiple models compared ✅
+Ensures selection of the best performing model based on evaluation metrics or business criteria.
+EDA investigation used visualizations ✅
+Visual exploration of data helps identify trends, anomalies, or feature importance.
+Everything containerized in Docker image ✅
+Ensures portability, reproducibility, and ease of deployment across environments.
+Visualization to compare model to baseline ✅
+Helps communicate improvement and justify the chosen model relative to a simple baseline.
